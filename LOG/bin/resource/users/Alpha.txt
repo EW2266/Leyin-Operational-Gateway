@@ -1,3 +1,0 @@
-Username : Alpha
-Password : 123456
-Permission: 1

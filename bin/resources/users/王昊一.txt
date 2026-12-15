@@ -1,3 +1,0 @@
-Username : 王昊一
-Password : steve
-Permission: 1
