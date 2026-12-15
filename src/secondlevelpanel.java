@@ -436,8 +436,8 @@ public class secondlevelpanel extends JFrame {
 
 	private void setnames(int start, int end, String str) {
 		String endpoint = "https://oss-us-west-1.aliyuncs.com";
-		String accessKeyId = "LTAI4GDxcW1PHxsHNi1mHayL";
-		String accessKeySecret = "QmK2T457Jicpo7KHtaQjWmiMg51Igc";
+		String accessKeyId = System.getenv("OSS_ACCESS_KEY_ID");
+		String accessKeySecret = System.getenv("OSS_ACCESS_KEY_SECRET");
 		String bucketName = "leyin-test";
 		ossClient = new OSSClientBuilder().build(endpoint, accessKeyId, accessKeySecret);
 		ListObjectsV2Request listObjectsV2Request = new ListObjectsV2Request(bucketName);

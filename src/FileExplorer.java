@@ -50,8 +50,8 @@ public class FileExplorer extends javax.swing.JFrame {
 
 	public FileExplorer(String str) throws URISyntaxException {
 		String endpoint = "https://oss-us-west-1.aliyuncs.com";
-		String accessKeyId = "LTAI4GDxcW1PHxsHNi1mHayL";
-		String accessKeySecret = "QmK2T457Jicpo7KHtaQjWmiMg51Igc";
+		String accessKeyId = System.getenv("OSS_ACCESS_KEY_ID");
+		String accessKeySecret = System.getenv("OSS_ACCESS_KEY_SECRET");
 		bucketName = "leyin-test";
 		ossClient = new OSSClientBuilder().build(endpoint, accessKeyId, accessKeySecret);
 
