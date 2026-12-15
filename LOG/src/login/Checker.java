@@ -29,8 +29,8 @@ public class Checker {
 	public Checker(String username) {
 
 		this.endpoint = "https://oss-us-west-1.aliyuncs.com";
-		accessKeyId = "LTAI4GDxcW1PHxsHNi1mHayL";
-		accessKeySecret = "QmK2T457Jicpo7KHtaQjWmiMg51Igc";
+		accessKeyId = System.getenv("OSS_ACCESS_KEY_ID");
+		accessKeySecret = System.getenv("OSS_ACCESS_KEY_SECRET");
 		bucketName = "leyin-test";
 		client = new OSSClientBuilder().build(endpoint, accessKeyId, accessKeySecret);
 		String key1 = "resources/Users/";
