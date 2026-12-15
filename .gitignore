@@ -1,2 +1,3 @@
-# Compiled Java classes (rebuilt by the IDE from src/)
+# Build output (the IDE rebuilds it from src/)
+bin/
 *.class
